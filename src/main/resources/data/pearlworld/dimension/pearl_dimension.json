@@ -1,0 +1,12 @@
+{
+  "type": "pearlworld:pearl_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "seed": 888999111,
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "preset": "minecraft:overworld"
+    }
+  }
+}
